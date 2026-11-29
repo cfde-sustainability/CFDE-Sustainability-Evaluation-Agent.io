@@ -10,7 +10,10 @@ An agentic workflow for evaluating the quarterly submissions of Common Fund (CF)
 4. Review the per-criterion results, evidence and sources, then record any reviewer adjustments.
 
 How it works:
-** insert diagram
+
+<p align="center">
+  <img src="Scoring_Flow.png" alt="CFDE Sustainability Evaluation Agent Workflow" width="700">
+</p>
 
 ## Evaluation rubric
 
